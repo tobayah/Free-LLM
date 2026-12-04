@@ -70,6 +70,7 @@ Sign up and receive credits to use until depleted.
 | [Scaleway](https://console.scaleway.com/generative-api/models) | Standard | 1M free tokens (trial) | 1M tokens | One-time trial | Mistral, Llama, Qwen (EU-hosted) |
 | [Yi AI](https://www.01.ai/) | Standard | Initial trial credits | Credit-based | One-time trial | Yi-Large (200K context) |
 | [Requesty](https://requesty.ai/) | Standard | Free monthly credits | Free monthly credits | Free tier included | Multi-provider routing |
+| [OpenCSG](https://opencsg.com) | Standard | ¥30 TOKEN voucher + 1-month CSGLite subscription (¥39 value) after signup + real-name verification; +¥20 TOKEN voucher for hackathon signup (Dec 3, 2026–Jan 8, 2027) | Credit-based | 3 months (TOKEN vouchers) | deepseek-v4.1-flash-1017 (users report it performs well — test and compare yourself); multiple models via OpenAI-compatible API |
 
 ### 🖥️ Local / Self-Hosted (Unlimited & Private)
 
